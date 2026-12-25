@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Light TV Launcher</string>
+    <string name="settings">Launcher settings</string>
+    <string name="accessibility_label">Light TV Home override</string>
+    <string name="accessibility_description">Optional no-root Home override. When enabled in system Accessibility settings and turned on in launcher settings, pressing Home opens Light TV Launcher.</string>
+</resources>

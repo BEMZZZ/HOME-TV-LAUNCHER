@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#05070A">
+    <ImageView android:id="@+id/wallpaper" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:contentDescription="@null" android:scaleType="centerCrop" />
+    <View android:id="@+id/dimScrim" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#05070A" />
+    <View android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/scrim_gradient" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+        android:paddingStart="48dp" android:paddingEnd="48dp" android:paddingTop="24dp" android:paddingBottom="28dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="end|center_vertical" android:orientation="horizontal">
+            <TextView android:id="@+id/clock" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:textColor="#FFFFFF" android:textSize="20sp" />
+            <ImageButton android:id="@+id/btnSearch" android:layout_width="48dp" android:layout_height="48dp" android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Search apps" android:src="@drawable/ic_search" />
+            <ImageButton android:id="@+id/btnRefresh" android:layout_width="48dp" android:layout_height="48dp" android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Refresh wallpaper" android:src="@drawable/ic_refresh" />
+            <ImageButton android:id="@+id/btnInputs" android:layout_width="48dp" android:layout_height="48dp" android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="TV inputs" android:src="@drawable/ic_input" />
+            <ImageButton android:id="@+id/btnSettings" android:layout_width="48dp" android:layout_height="48dp" android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Settings" android:src="@drawable/ic_settings" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/prayerCard" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:background="@drawable/prayer_card_bg" android:orientation="vertical"
+            android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="12dp" android:paddingBottom="12dp">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                <TextView android:id="@+id/prayerTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Al-Thuqbah / Al Khobar" android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:id="@+id/prayerCountdown" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginStart="18dp" android:textColor="#BFE3FF" android:textSize="15sp" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/prayerTimes" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:orientation="horizontal" />
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/rows"
+            android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginTop="18dp" android:layout_weight="1"
+            android:clipToPadding="false" android:overScrollMode="never" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cardRoot" android:layout_width="176dp" android:layout_height="104dp"
+    android:focusable="true" android:focusableInTouchMode="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center"
+        android:orientation="vertical" android:padding="10dp">
+        <ImageView android:id="@+id/cardIcon" android:layout_width="72dp" android:layout_height="48dp"
+            android:contentDescription="@null" android:scaleType="fitCenter" />
+        <TextView android:id="@+id/cardTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:ellipsize="end" android:gravity="center" android:maxLines="1" android:textColor="#FFFFFF" android:textSize="14sp" />
+    </LinearLayout>
+</FrameLayout>
